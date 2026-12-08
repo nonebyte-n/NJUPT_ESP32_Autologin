@@ -1,0 +1,3 @@
+# 非敏感默认配置, sdkconfig 本身不纳入版本管理
+CONFIG_IDF_TARGET="esp32s3"
+CONFIG_AUTOLOGIN_CHECK_INTERVAL_MS=15000

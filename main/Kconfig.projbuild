@@ -1,0 +1,42 @@
+menu "AutoLogin Configuration"
+
+    config AUTOLOGIN_WIFI_SSID
+        string "Wi-Fi SSID"
+        default ""
+        help
+            SSID of the router that provides access to the campus network.
+            This value is stored in sdkconfig, which is git-ignored.
+
+    config AUTOLOGIN_WIFI_PASSWORD
+        string "Wi-Fi password"
+        default ""
+        help
+            Password of the Wi-Fi above. Leave empty for an open network.
+
+    config AUTOLOGIN_PORTAL_ACCOUNT
+        string "Portal account (student ID)"
+        default ""
+        help
+            Campus portal account, usually the student ID.
+
+    config AUTOLOGIN_PORTAL_ISP
+        string "Portal ISP suffix"
+        default "@cmcc"
+        help
+            ISP suffix appended to the account, e.g. @cmcc (China Mobile),
+            @telecom (China Telecom) or @unicom (China Unicom).
+
+    config AUTOLOGIN_PORTAL_PASSWORD
+        string "Portal password"
+        default ""
+        help
+            Campus portal password.
+
+    config AUTOLOGIN_CHECK_INTERVAL_MS
+        int "Internet probe interval (ms)"
+        default 15000
+        range 1000 600000
+        help
+            How often the device checks whether the internet is reachable.
+
+endmenu
