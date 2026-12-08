@@ -1,4 +1,4 @@
-# esp32s3-autologin
+# NJUPT_ESP32_Autologin
 
 基于 ESP32-S3 的南京邮电大学（NJUPT）校园网自动登录器。设备连接路由器后持续探测外网，一旦发现被校园门户劫持，就调用 Dr.COM ePortal 接口自动完成认证，断网后按指数退避重试。
 
